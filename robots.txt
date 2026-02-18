@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paramounttreeservices.com/sitemap.xml
